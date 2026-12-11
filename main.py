@@ -374,6 +374,9 @@ def solve(data: bytes) -> bytes:
 
 
 def main():
+    import gc
+    gc.freeze()
+    gc.disable()
     inpath = _find_input()
     if inpath is not None:
         with open(inpath, 'rb') as f:
